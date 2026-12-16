@@ -117,7 +117,7 @@ def show_brand_sidebar():
             "Perhitungan ARAS", "Hasil & Riwayat", "Pengaturan"
         ])
         st.markdown("---")
-        st.caption("Supplier v1.0 · Demo akademik")
+        st.caption("Supplier v1.0")
         if st.button("Keluar", use_container_width=True):
             st.session_state.clear()
             st.rerun()
@@ -152,8 +152,6 @@ def dashboard():
         <div class="info-card"><div class="label">METODE YANG DIGUNAKAN</div><div class="value" style="font-size:22px">ARAS</div><div class="hint">Additive Ratio Assessment</div></div><br>
         <div class="info-card"><div class="label">OBJEK KEPUTUSAN</div><div class="value" style="font-size:20px">Supplier Ayam</div><div class="hint">Pemilihan pemasok bahan baku UMKM kuliner</div></div>
         """, unsafe_allow_html=True)
-        st.info("Dataset awal yang tersedia adalah data simulasi untuk demonstrasi aplikasi, bukan data supplier aktual.")
-
 
 # ----------------------------- DATA SUPPLIER ------------------------
 def supplier_page():
