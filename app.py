@@ -99,8 +99,6 @@ def login_screen():
                     st.session_state.update(logged_in=True, username=username)
                     st.rerun()
                 st.error("Username atau password tidak sesuai.")
-        st.caption("Akun demo awal: admin / admin123. Ganti password melalui menu Pengaturan setelah masuk.")
-
 
 def show_brand_sidebar():
     with st.sidebar:
